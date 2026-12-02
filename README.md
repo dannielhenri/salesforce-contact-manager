@@ -76,3 +76,9 @@ Estudante de Análise e Desenvolvimento de Sistemas, em transição de carreira 
 ---
 
 *Projeto desenvolvido para fins de aprendizado e construção de portfólio profissional.*
+
+## 📸 Demonstração
+
+### Tela principal — Gerenciador de Contatos
+
+![Tela principal do Gerenciador de Contatos](docs/images/contact-manager.png)
