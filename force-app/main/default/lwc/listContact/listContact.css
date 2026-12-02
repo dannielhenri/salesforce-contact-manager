@@ -1,0 +1,11 @@
+/* Cartão principal */
+lightning-card {
+    display: block;
+    border-radius: 8px;
+}
+
+/* Tabela de contatos */
+lightning-datatable {
+    display: block;
+    padding: 8px 16px;
+}
